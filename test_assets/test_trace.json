@@ -1,0 +1,51 @@
+{
+  "trace_id": "test_trace_001",
+  "generated_at": "2026-03-24T10:00:00Z",
+  "description": "Sample trace for testing sandbox replay",
+  "calls": [
+    {
+      "call_id": "echo_001",
+      "tool_name": "echo",
+      "arguments": {
+        "message": "Hello World",
+        "uppercase": false
+      },
+      "timestamp": "2026-03-24T10:30:00Z"
+    },
+    {
+      "call_id": "echo_002",
+      "tool_name": "echo",
+      "arguments": {
+        "message": "Testing uppercase mode",
+        "uppercase": true
+      },
+      "timestamp": "2026-03-24T10:31:00Z"
+    },
+    {
+      "call_id": "add_001",
+      "tool_name": "add",
+      "arguments": {
+        "a": 5,
+        "b": 3
+      },
+      "timestamp": "2026-03-24T10:32:00Z"
+    },
+    {
+      "call_id": "add_002",
+      "tool_name": "add",
+      "arguments": {
+        "a": 10.5,
+        "b": 2.5
+      },
+      "timestamp": "2026-03-24T10:33:00Z"
+    },
+    {
+      "call_id": "echo_003",
+      "tool_name": "echo",
+      "arguments": {
+        "message": "Another message to test idempotency"
+      },
+      "timestamp": "2026-03-24T10:34:00Z"
+    }
+  ]
+}

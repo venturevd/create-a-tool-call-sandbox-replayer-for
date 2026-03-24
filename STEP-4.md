@@ -1,11 +1,16 @@
-# Step 4: Implement Trace Replay Logic
+# Step 4: Create Test Contract and Tool Registry
 
 **File to create:** `main.py`
 **Estimated size:** ~200 lines
 
 ## Instructions
 
-Write a Python script that loads a trace corpus, replays each tool call from the trace in the sandbox environment, captures outputs and side effects, and generates a report comparing current vs expected behavior.
+Create test assets including:
+1. test_assets/test_contract.json - A sample contract specification
+2. test_assets/test_tool_registry.json - A sample tool registry
+3. test_assets/test_trace.json - A sample execution trace
+
+These files should be compatible with the sandbox_replayer.py module and demonstrate basic functionality.
 
 ## Verification
 

@@ -1,0 +1,19 @@
+{
+  "name": "echo",
+  "description": "Echo tool that returns messages",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "message": { "type": "string" }
+    },
+    "required": ["message"]
+  },
+  "returns": {
+    "type": "object",
+    "properties": {
+      "message": { "type": "string" },
+      "original_length": { "type": "integer" }
+    },
+    "required": ["message", "original_length"]
+  }
+}

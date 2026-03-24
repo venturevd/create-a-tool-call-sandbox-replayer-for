@@ -1,0 +1,10 @@
+{
+  "calls": [
+    {
+      "call_id": "echo_001",
+      "tool_name": "echo",
+      "arguments": { "message": "Single spec format test" },
+      "timestamp": "2026-03-24T10:00:00Z"
+    }
+  ]
+}

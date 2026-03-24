@@ -1,0 +1,34 @@
+{
+  "total_calls": 1,
+  "successful_calls": 1,
+  "failed_calls": 0,
+  "schema_violations": [],
+  "idempotency_violations": [],
+  "side_effect_detections": [],
+  "registration_errors": [],
+  "call_results": [
+    {
+      "call": {
+        "call_id": "echo_001",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Single spec format test"
+        },
+        "timestamp": "2026-03-24T10:00:00Z",
+        "trace_id": null
+      },
+      "success": true,
+      "output": {
+        "_mock": true,
+        "message": "mocked_message",
+        "original_length": 576
+      },
+      "error": null,
+      "tool_version": "mock",
+      "output_valid": true,
+      "validation_errors": [],
+      "is_idempotent": true
+    }
+  ],
+  "generated_at": "2026-03-24T12:42:23.596082+00:00"
+}

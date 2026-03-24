@@ -1,0 +1,83 @@
+{
+  "registry_id": "test-registry-v1",
+  "version": "1.0.0",
+  "tools": {
+    "echo": {
+      "name": "echo",
+      "description": "Echo tool that returns messages",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "Message to echo"
+          },
+          "uppercase": {
+            "type": "boolean",
+            "description": "Convert to uppercase",
+            "default": false
+          }
+        },
+        "required": ["message"]
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "Echoed message"
+          },
+          "original_length": {
+            "type": "integer",
+            "description": "Original message length"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["echo_result"]
+          }
+        },
+        "required": ["message", "original_length", "type"]
+      },
+      "metadata": {
+        "category": "io",
+        "side_effects": false
+      }
+    },
+    "add": {
+      "name": "add",
+      "description": "Add two numbers",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "a": {
+            "type": "number",
+            "description": "First operand"
+          },
+          "b": {
+            "type": "number",
+            "description": "Second operand"
+          }
+        },
+        "required": ["a", "b"]
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "sum": {
+            "type": "number",
+            "description": "Sum of a and b"
+          },
+          "operation": {
+            "type": "string",
+            "enum": ["addition"]
+          }
+        },
+        "required": ["sum", "operation"]
+      },
+      "metadata": {
+        "category": "math",
+        "side_effects": false
+      }
+    }
+  }
+}

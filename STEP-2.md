@@ -1,14 +1,12 @@
-# Step 2: Documentation
+# Step 2: Create README
 
-**File to create:** `README.md`
-**Estimated size:** ~30 lines
-
-**Depends on:** STEP-1.md (those files should already exist)
+**File to create:** `main.py`
+**Estimated size:** ~200 lines
 
 ## Instructions
 
-Write a README.md for this tool. Title: Create CLI interface. Include: what it does, how to install, how to use, example usage.
+Write a README.md file that explains how to use the CLI tool, including installation instructions, usage examples, and a description of the available parameters.
 
 ## Verification
 
-Run: `cat README.md`
+Run: `python3 main.py --help`

@@ -1,12 +1,12 @@
 {
-  "total_calls": 3,
+  "total_calls": 4,
   "passed_calls": 3,
-  "failed_calls": 0,
-  "success_rate": 1.0,
+  "failed_calls": 1,
+  "success_rate": 0.75,
   "schema_violations": [],
   "idempotency_violations": [],
   "side_effect_detections": [],
-  "start_time": "2026-03-24T11:41:29.392636+00:00",
-  "end_time": "2026-03-24T11:41:29.399335+00:00",
+  "start_time": "2026-03-24T12:11:54.902521+00:00",
+  "end_time": "2026-03-24T12:11:54.909063+00:00",
   "has_regressions": false
 }

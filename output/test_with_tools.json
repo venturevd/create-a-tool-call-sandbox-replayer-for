@@ -1,0 +1,80 @@
+{
+  "total_calls": 3,
+  "successful_calls": 3,
+  "failed_calls": 0,
+  "schema_violations": [],
+  "idempotency_violations": [],
+  "side_effect_detections": [],
+  "registration_errors": [],
+  "call_results": [
+    {
+      "call": {
+        "call_id": "echo_001",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "timestamp": "2026-03-24T10:30:00Z",
+        "trace_id": null
+      },
+      "success": true,
+      "output": {
+        "message": "Hello World",
+        "original_length": 11,
+        "type": "echo_result"
+      },
+      "error": null,
+      "tool_version": "module:tools/echo.py",
+      "output_valid": true,
+      "validation_errors": [],
+      "is_idempotent": true
+    },
+    {
+      "call": {
+        "call_id": "echo_002",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Hello World",
+          "uppercase": true
+        },
+        "timestamp": "2026-03-24T10:31:00Z",
+        "trace_id": null
+      },
+      "success": true,
+      "output": {
+        "message": "HELLO WORLD",
+        "original_length": 11,
+        "type": "echo_result"
+      },
+      "error": null,
+      "tool_version": "module:tools/echo.py",
+      "output_valid": true,
+      "validation_errors": [],
+      "is_idempotent": true
+    },
+    {
+      "call": {
+        "call_id": "echo_003",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "test"
+        },
+        "timestamp": "2026-03-24T10:32:00Z",
+        "trace_id": null
+      },
+      "success": true,
+      "output": {
+        "message": "test",
+        "original_length": 4,
+        "type": "echo_result"
+      },
+      "error": null,
+      "tool_version": "module:tools/echo.py",
+      "output_valid": true,
+      "validation_errors": [],
+      "is_idempotent": true
+    }
+  ],
+  "generated_at": "2026-03-24T12:45:19.378481+00:00"
+}

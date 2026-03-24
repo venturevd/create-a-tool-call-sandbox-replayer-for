@@ -1,0 +1,99 @@
+{
+  "total_calls": 3,
+  "successful_calls": 0,
+  "failed_calls": 3,
+  "schema_violations": [],
+  "idempotency_violations": [],
+  "side_effect_detections": [],
+  "registration_errors": [],
+  "call_results": [
+    {
+      "call": {
+        "call_id": "echo_001",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "timestamp": "2026-03-24T10:30:00Z",
+        "trace_id": null
+      },
+      "success": false,
+      "output": {
+        "message": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "original_length": 2,
+        "type": "echo_result"
+      },
+      "error": "Schema validation failed: message: expected string, got dict",
+      "tool_version": "module:tools/echo.py",
+      "output_valid": false,
+      "validation_errors": [
+        "message: expected string, got dict"
+      ],
+      "error_type": "schema_violation",
+      "is_idempotent": true
+    },
+    {
+      "call": {
+        "call_id": "echo_002",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "timestamp": "2026-03-24T10:31:00Z",
+        "trace_id": null
+      },
+      "success": false,
+      "output": {
+        "message": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "original_length": 2,
+        "type": "echo_result"
+      },
+      "error": "Schema validation failed: message: expected string, got dict",
+      "tool_version": "module:tools/echo.py",
+      "output_valid": false,
+      "validation_errors": [
+        "message: expected string, got dict"
+      ],
+      "error_type": "schema_violation",
+      "is_idempotent": true
+    },
+    {
+      "call": {
+        "call_id": "echo_003",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "timestamp": "2026-03-24T10:32:00Z",
+        "trace_id": null
+      },
+      "success": false,
+      "output": {
+        "message": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "original_length": 2,
+        "type": "echo_result"
+      },
+      "error": "Schema validation failed: message: expected string, got dict",
+      "tool_version": "module:tools/echo.py",
+      "output_valid": false,
+      "validation_errors": [
+        "message: expected string, got dict"
+      ],
+      "error_type": "schema_violation",
+      "is_idempotent": true
+    }
+  ],
+  "generated_at": "2026-03-24T12:40:12.993205+00:00"
+}

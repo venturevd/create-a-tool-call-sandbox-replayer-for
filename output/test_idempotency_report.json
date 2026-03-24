@@ -1,0 +1,108 @@
+{
+  "total_calls": 3,
+  "successful_calls": 3,
+  "failed_calls": 0,
+  "schema_violations": [],
+  "idempotency_violations": [
+    {
+      "call_id": "count_002",
+      "tool_name": "get_count",
+      "issue": "non_idempotent",
+      "message": "Same tool+arguments produced different outputs"
+    },
+    {
+      "call_id": "count_003",
+      "tool_name": "get_count",
+      "issue": "non_idempotent",
+      "message": "Same tool+arguments produced different outputs"
+    },
+    {
+      "call_id": "count_002",
+      "tool_name": "get_count",
+      "issue": "trace_non_idempotent",
+      "message": "Same tool+arguments appeared multiple times with different outputs"
+    },
+    {
+      "call_id": "count_003",
+      "tool_name": "get_count",
+      "issue": "trace_non_idempotent",
+      "message": "Same tool+arguments appeared multiple times with different outputs"
+    }
+  ],
+  "side_effect_detections": [],
+  "registration_errors": [],
+  "call_results": [
+    {
+      "call": {
+        "call_id": "count_001",
+        "tool_name": "get_count",
+        "arguments": {},
+        "timestamp": "2026-03-24T10:30:00Z",
+        "trace_id": null
+      },
+      "success": true,
+      "output": {
+        "count": 1,
+        "type": "counter_result"
+      },
+      "error": null,
+      "tool_version": "module:tools/test_tools_counter.py",
+      "output_valid": true,
+      "validation_errors": [],
+      "is_idempotent": true
+    },
+    {
+      "call": {
+        "call_id": "count_002",
+        "tool_name": "get_count",
+        "arguments": {},
+        "timestamp": "2026-03-24T10:31:00Z",
+        "trace_id": null
+      },
+      "success": true,
+      "output": {
+        "count": 2,
+        "type": "counter_result"
+      },
+      "error": null,
+      "tool_version": "module:tools/test_tools_counter.py",
+      "output_valid": true,
+      "validation_errors": [],
+      "is_idempotent": false,
+      "idempotency_violation": {
+        "call_id": "count_002",
+        "tool_name": "get_count",
+        "issue": "non_idempotent",
+        "message": "Same tool+arguments produced different outputs"
+      },
+      "is_idempotent_within_trace": false
+    },
+    {
+      "call": {
+        "call_id": "count_003",
+        "tool_name": "get_count",
+        "arguments": {},
+        "timestamp": "2026-03-24T10:32:00Z",
+        "trace_id": null
+      },
+      "success": true,
+      "output": {
+        "count": 3,
+        "type": "counter_result"
+      },
+      "error": null,
+      "tool_version": "module:tools/test_tools_counter.py",
+      "output_valid": true,
+      "validation_errors": [],
+      "is_idempotent": false,
+      "idempotency_violation": {
+        "call_id": "count_003",
+        "tool_name": "get_count",
+        "issue": "non_idempotent",
+        "message": "Same tool+arguments produced different outputs"
+      },
+      "is_idempotent_within_trace": false
+    }
+  ],
+  "generated_at": "2026-03-24T12:42:08.282237+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "total_calls": 3,
+  "successful_calls": 0,
+  "failed_calls": 3,
+  "schema_violations": [],
+  "idempotency_violations": [],
+  "side_effect_detections": [],
+  "registration_errors": [],
+  "call_results": [
+    {
+      "call": {
+        "call_id": "echo_001",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Hello World",
+          "uppercase": false
+        },
+        "timestamp": "2026-03-24T10:30:00Z",
+        "trace_id": null
+      },
+      "success": false,
+      "output": null,
+      "error": "TypeError: Function 'echo' signature mismatch. Expected parameters: . Received arguments keys: ['message', 'uppercase']",
+      "tool_version": "module:/tmp/bad_sig.py"
+    },
+    {
+      "call": {
+        "call_id": "echo_002",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "Hello World",
+          "uppercase": true
+        },
+        "timestamp": "2026-03-24T10:31:00Z",
+        "trace_id": null
+      },
+      "success": false,
+      "output": null,
+      "error": "TypeError: Function 'echo' signature mismatch. Expected parameters: . Received arguments keys: ['message', 'uppercase']",
+      "tool_version": "module:/tmp/bad_sig.py"
+    },
+    {
+      "call": {
+        "call_id": "echo_003",
+        "tool_name": "echo",
+        "arguments": {
+          "message": "test"
+        },
+        "timestamp": "2026-03-24T10:32:00Z",
+        "trace_id": null
+      },
+      "success": false,
+      "output": null,
+      "error": "TypeError: Function 'echo' signature mismatch. Expected parameters: . Received arguments keys: ['message']",
+      "tool_version": "module:/tmp/bad_sig.py"
+    }
+  ],
+  "generated_at": "2026-03-24T12:45:31.945639+00:00"
+}
