@@ -1,0 +1,7 @@
+# Tool Sandbox Replayer — Dependencies
+
+# JSON Schema validation
+jsonschema>=4.0.0
+
+# Test dependencies (optional)
+pytest>=7.0.0

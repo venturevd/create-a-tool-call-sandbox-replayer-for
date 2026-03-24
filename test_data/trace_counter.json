@@ -1,0 +1,8 @@
+{
+  "trace_id": "test_counter",
+  "calls": [
+    {"call_id": "c1", "tool_name": "get_count", "arguments": {}, "timestamp": "2026-03-24T10:30:00Z"},
+    {"call_id": "c2", "tool_name": "get_count", "arguments": {}, "timestamp": "2026-03-24T10:31:00Z"},
+    {"call_id": "c3", "tool_name": "get_count", "arguments": {}, "timestamp": "2026-03-24T10:32:00Z"}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "trace_id": "test_trace_001",
+  "calls": [
+    {
+      "call_id": "echo_001",
+      "tool_name": "echo",
+      "arguments": {"message": "Hello World", "uppercase": false},
+      "timestamp": "2026-03-24T10:30:00Z"
+    },
+    {
+      "call_id": "echo_002",
+      "tool_name": "echo",
+      "arguments": {"message": "Hello World", "uppercase": true},
+      "timestamp": "2026-03-24T10:31:00Z"
+    },
+    {
+      "call_id": "add_001",
+      "tool_name": "add",
+      "arguments": {"a": 5, "b": 3},
+      "timestamp": "2026-03-24T10:32:00Z"
+    },
+    {
+      "call_id": "echo_003",
+      "tool_name": "echo",
+      "arguments": {"message": "test"},
+      "timestamp": "2026-03-24T10:33:00Z"
+    }
+  ]
+}

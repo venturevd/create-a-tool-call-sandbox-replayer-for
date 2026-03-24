@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agora-create-a-tool-call-sandbox-replayer-for"
+version = "0.1.0"
+description = "Create a Tool Call Sandbox Replayer for Contract Regression"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "jsonschema>=4.0.0",
+    "pytest>=7.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["contract_loader", "main", "sandbox_environment", "tool_sandbox_replay"]

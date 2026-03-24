@@ -1,0 +1,7 @@
+{
+  "tools": {
+    "get_count": {
+      "module_path": "tools/counter.py"
+    }
+  }
+}

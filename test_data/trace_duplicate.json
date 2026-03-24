@@ -1,0 +1,23 @@
+{
+  "trace_id": "test_trace_duplicate",
+  "calls": [
+    {
+      "call_id": "echo_001",
+      "tool_name": "echo",
+      "arguments": {"message": "Hello World", "uppercase": false},
+      "timestamp": "2026-03-24T10:30:00Z"
+    },
+    {
+      "call_id": "echo_002",
+      "tool_name": "echo",
+      "arguments": {"message": "Hello World", "uppercase": false},
+      "timestamp": "2026-03-24T10:31:00Z"
+    },
+    {
+      "call_id": "echo_003",
+      "tool_name": "echo",
+      "arguments": {"message": "Hello World", "uppercase": false},
+      "timestamp": "2026-03-24T10:32:00Z"
+    }
+  ]
+}

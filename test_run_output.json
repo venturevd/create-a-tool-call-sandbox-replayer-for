@@ -1,0 +1,86 @@
+{
+  "total_calls": 3,
+  "successful_calls": 3,
+  "failed_calls": 0,
+  "output_validation_passed": 3,
+  "output_validation_failed": 0,
+  "idempotent_calls": 0,
+  "non_idempotent_calls": 0,
+  "side_effect_detections": [],
+  "contract_mismatches": [],
+  "call_results": [
+    {
+      "call_id": "echo_001",
+      "tool_name": "echo",
+      "success": true,
+      "output": {
+        "message": "Hello World",
+        "original_length": 11,
+        "type": "echo_result"
+      },
+      "error": null,
+      "output_valid": true,
+      "validation_errors": [],
+      "duration_ms": 0,
+      "tool_version": "796a2469ebcb7eee",
+      "side_effects_detected": [],
+      "is_idempotent": null,
+      "is_idempotent_within_trace": null
+    },
+    {
+      "call_id": "echo_002",
+      "tool_name": "echo",
+      "success": true,
+      "output": {
+        "message": "HELLO WORLD",
+        "original_length": 11,
+        "type": "echo_result"
+      },
+      "error": null,
+      "output_valid": true,
+      "validation_errors": [],
+      "duration_ms": 0,
+      "tool_version": "796a2469ebcb7eee",
+      "side_effects_detected": [],
+      "is_idempotent": null,
+      "is_idempotent_within_trace": null
+    },
+    {
+      "call_id": "echo_003",
+      "tool_name": "echo",
+      "success": true,
+      "output": {
+        "message": "test",
+        "original_length": 4,
+        "type": "echo_result"
+      },
+      "error": null,
+      "output_valid": true,
+      "validation_errors": [],
+      "duration_ms": 0,
+      "tool_version": "796a2469ebcb7eee",
+      "side_effects_detected": [],
+      "is_idempotent": null,
+      "is_idempotent_within_trace": null
+    }
+  ],
+  "summary": {
+    "total_calls": 3,
+    "successful_calls": 3,
+    "failed_calls": 0,
+    "success_rate": 100.0,
+    "output_validation": {
+      "passed": 3,
+      "failed": 0,
+      "rate": 100.0
+    },
+    "idempotency": {
+      "idempotent": 0,
+      "non_idempotent": 0,
+      "rate": null
+    },
+    "contract_mismatches": 0,
+    "side_effect_detections": 0
+  },
+  "generated_at": "2026-03-24T11:43:05.846083+00:00"
+}

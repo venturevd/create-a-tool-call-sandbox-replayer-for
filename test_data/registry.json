@@ -1,0 +1,14 @@
+{
+  "tools": {
+    "echo": {
+      "module_path": "tools/echo.py",
+      "description": "Echo tool",
+      "category": "utility"
+    },
+    "add": {
+      "module_path": "tools/echo.py",
+      "description": "Add two numbers",
+      "category": "math"
+    }
+  }
+}

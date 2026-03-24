@@ -1,0 +1,21 @@
+{
+  "name": "add",
+  "description": "Add two numbers",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "a": { "type": "integer" },
+      "b": { "type": "integer" }
+    },
+    "required": ["a", "b"]
+  },
+  "returns": {
+    "type": "object",
+    "properties": {
+      "sum": { "type": "integer" },
+      "operation": { "type": "string" }
+    },
+    "required": ["sum", "operation"]
+  },
+  "metadata": {}
+}

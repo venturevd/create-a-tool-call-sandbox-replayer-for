@@ -1,0 +1,17 @@
+{
+  "name": "get_count",
+  "description": "Returns an incrementing counter",
+  "parameters": {
+    "type": "object",
+    "properties": {}
+  },
+  "returns": {
+    "type": "object",
+    "properties": {
+      "count": { "type": "integer" },
+      "type": { "type": "string" }
+    },
+    "required": ["count", "type"]
+  },
+  "metadata": {}
+}

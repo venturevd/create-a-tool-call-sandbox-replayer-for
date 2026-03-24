@@ -1,0 +1,32 @@
+{
+  "name": "echo",
+  "description": "Echo tool that returns messages",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "message": {
+        "type": "string",
+        "description": "The message to echo"
+      },
+      "uppercase": {
+        "type": "boolean",
+        "description": "Transform to uppercase"
+      }
+    },
+    "required": ["message"]
+  },
+  "returns": {
+    "type": "object",
+    "properties": {
+      "message": { "type": "string" },
+      "original_length": { "type": "integer" },
+      "type": { "type": "string" }
+    },
+    "required": ["message", "original_length", "type"]
+  },
+  "metadata": {
+    "category": "utility",
+    "side_effects": false,
+    "idempotency": "safe"
+  }
+}
